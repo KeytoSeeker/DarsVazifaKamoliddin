@@ -1,0 +1,6 @@
+from django.urls import path
+from .views import FilmListView
+
+urlpatterns = [
+    path('films/', FilmListView.as_view(), name='film-list'),
+]
